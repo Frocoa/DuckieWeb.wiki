@@ -7,7 +7,7 @@ La semana del Lunes 9 todos los miembros debieron investigar conceptos básicos 
 El equipo organiza todas las tareas utilizando Trello.
 
 ### Tareas completas:
-* Aprender qué es una API, 
+* Aprender qué es una API 
 * Aprender qué es un framework
 * Investigar sobre aplicación web 
 * Comprender el request response pattern
