@@ -3,8 +3,7 @@
 Secretario: Joaquín Uribe
 
 ## Semana 9
-La semana del Lunes 9 todos los miembros debieron investigar conceptos básicos sobre el desarrollo web además se determinaron los horarios en los que se podrían reunir, siendo estos los Lunes a las 12:00 y los Miércoles a las 10:15.
-
+La semana del Lunes 9 todos los miembros debieron investigar conceptos básicos sobre el desarrollo web además se determinaron los horarios en los que se podrían reunir, siendo estos los Lunes a las 12:00 y los Miércoles a las 10:15.\
 El equipo organiza todas las tareas utilizando Trello.
 
 ### Tareas completas:
